@@ -30,14 +30,11 @@ function Cadastrar() {
   return (
     <div className="cerf-scan-bg screen-vh flex items-center justify-center">
       <div className="w-full max-w-xl cerf-surface">
-        {/* Header */}
         <div className="px-6 pt-6 pb-4">
           <h1 className="cerf-heading text-center text-2xl">Cadastro de Usuários</h1>
         </div>
 
-        {/* Formulário */}
         <form id="cadastroForm" className="px-6 pb-6 space-y-6" onSubmit={handleSalvarCadastro}>
-          {/* Nome Completo */}
           <div className="space-y-2">
             <label htmlFor="nome" className="cerf-label block">
               Nome Completo
@@ -53,7 +50,6 @@ function Cadastrar() {
             />
           </div>
 
-          {/* Tipo de Usuário */}
           <div className="space-y-2">
             <label htmlFor="tipoUsuario" className="cerf-label block">
               Tipo de Usuário
@@ -73,7 +69,6 @@ function Cadastrar() {
             </select>
           </div>
 
-          {/* Captura Facial */}
           <div className="space-y-2">
             <label className="cerf-label block">Captura Facial</label>
             <VideoCanvasDetector
@@ -86,14 +81,12 @@ function Cadastrar() {
             />
           </div>
 
-          {/* Mensagem do Sistema */}
           <div className="cerf-band-dark rounded-lg p-4 text-center">
             <p className="text-sm">
               {statusMessage || "Sistema pronto - Preencha os dados e inicie o reconhecimento"}
             </p>
           </div>
 
-          {/* Botões de Ação */}
           <div className="grid grid-cols-2 gap-4">
             {!isDetecting ? (
               <button
