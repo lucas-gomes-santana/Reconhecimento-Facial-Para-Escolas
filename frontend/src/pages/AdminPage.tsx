@@ -75,14 +75,13 @@ function AdminPage() {
   return (
     <main className="cerf-scan-bg min-h-screen p-8">
       <div className="max-w-3xl mx-auto space-y-6">
-        {/* Card de Cadastro */}
         <div className="cerf-surface p-6">
           <h1 className="cerf-heading text-2xl mb-2">Página do Diretor</h1>
           <p className="cerf-subtext text-sm mb-6">
             Cadastre ou exclua administradores e seguranças no sistema C.E.R.F
           </p>
 
-          {/* Mensagens de Feedback */}
+          {/* mensagem de sucesso ou erro */}
           {message.texto && (
             <div
               className={`mb-6 p-4 rounded-lg border ${
@@ -95,7 +94,6 @@ function AdminPage() {
             </div>
           )}
 
-          {/* Formulário */}
           <form onSubmit={handleCadastrarAdmin} className="space-y-4">
             <div>
               <label className="cerf-label block mb-2">Nome do Gestor</label>
@@ -161,7 +159,6 @@ function AdminPage() {
           </form>
         </div>
 
-        {/* Seção de Gerenciamento */}
         <div className="cerf-surface overflow-hidden">
           <div className="cerf-band-dark px-6 py-6">
             <div className="flex items-center gap-2 mb-2">
@@ -178,7 +175,6 @@ function AdminPage() {
           </div>
 
           <div className="p-6">
-            {/* Barra de Pesquisa */}
             <div className="relative mb-6">
               <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 h-5 w-5 text-gray-400" />
               <input
@@ -190,7 +186,6 @@ function AdminPage() {
               />
             </div>
 
-            {/* Lista de Admins */}
             {admins.length === 0 && !loadingList ? (
               <div className="text-center py-12">
                 <Users className="h-12 w-12 text-gray-400 mx-auto mb-4" />
@@ -257,7 +252,6 @@ function AdminPage() {
         </div>
       </div>
 
-      {/* Modal de Confirmação */}
       {adminParaRemover && (
         <div className="cerf-modal-overlay fixed inset-0 flex items-center justify-center p-4 z-50">
           <div className="cerf-surface max-w-md w-full p-6">
