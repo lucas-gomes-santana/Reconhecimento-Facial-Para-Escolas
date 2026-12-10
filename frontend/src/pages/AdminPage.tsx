@@ -36,7 +36,7 @@ function AdminPage() {
     carregarAdmins(true);
   }, []);
 
-  // Scroll infinito
+  // Detectar scroll para carregar admins
   useEffect(() => {
     const handleScroll = () => {
       if (
