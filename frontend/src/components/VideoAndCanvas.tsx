@@ -70,7 +70,6 @@ const VideoCanvasDetector: React.FC<VideoCanvasDetectorProps> = ({
             {getDistanceMessage(distanceStatus.status)}
           </div>
 
-          {/* Indicador adicional de expressão */}
           {expressionStatus && distanceStatus.status !== "sem_face" && (
             <div
               className={`px-3 py-2 rounded-lg text-sm font-medium ${

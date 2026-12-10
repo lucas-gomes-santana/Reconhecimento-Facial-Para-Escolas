@@ -1,5 +1,4 @@
 import { useState, useEffect, useCallback } from "react";
-
 import { useFaceDetection } from "../detection/useFaceDetection";
 import { useApi } from "../api/useApi";
 import { useValidation } from "../validation/useValidation";
@@ -61,13 +60,10 @@ export const useCadastroFacial = (): UseCadastroFacialReturn => {
     if (isDetecting) {
       const message = getDistanceMessage(distanceStatus.status);
       setStatusMessage(message);
-
-      // Habilita salvar apenas se estiver na distância ideal e com descritor
       setCanSave(distanceStatus.isIdeal && currentDescriptor !== null);
     }
   }, [distanceStatus, isDetecting, currentDescriptor, getDistanceMessage]);
 
-  // Atualiza status baseado em erros
   useEffect(() => {
     if (faceError) {
       setStatusMessage(`Erro: ${faceError}`);

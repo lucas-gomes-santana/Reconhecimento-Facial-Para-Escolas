@@ -207,11 +207,10 @@ export const useAdminPage = () => {
       );
     }
 
-    // Aplicar paginação
     const adminsParaExibir = adminsFiltrados.slice(0, page * ADMINS_PER_PAGE);
     setAdminsExibidos(adminsParaExibir);
 
-    // Verificar se há mais itens para carregar
+    // Verificar se há mais admins para carregar
     setHasMore(adminsFiltrados.length > adminsParaExibir.length);
   }, [todosAdmins, searchTerm, page]);
 

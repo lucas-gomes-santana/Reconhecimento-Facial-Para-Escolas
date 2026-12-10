@@ -1,5 +1,4 @@
 import { useState } from "react";
-
 import { useAuth } from "../auth/useAuth";
 import { baseURL } from "../../config/url";
 import { gerarRelatorioPdf } from "../../templates/generatePdf";

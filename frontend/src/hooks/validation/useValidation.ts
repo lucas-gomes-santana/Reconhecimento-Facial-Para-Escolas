@@ -1,5 +1,4 @@
 import { useCallback, useState } from "react";
-
 import type { DistanceStatus, DistanceValidationResult } from "../../types/distance.types";
 import type { ValidationResult } from "../../types/validation.types";
 import {

@@ -1,6 +1,5 @@
 import * as faceapi from "face-api.js";
 import { useState, useRef, useCallback, useEffect } from "react";
-
 import type { DistanceResult, DistanceConfig, ExpressionStatus } from "../../types/distance.types";
 import {
   calculateDistance as calculateDistanceUtil,
@@ -153,7 +152,6 @@ export const useFaceDetection = () => {
     }
   }, [setupCanvas]);
 
-  // Lógica de cálculo e desenho
   const calculateDistance = useCallback(
     (detection: FaceDetectionResult): DistanceResult => {
       const faceBox = detection.detection.box;
