@@ -7,7 +7,7 @@ const corsOptions: CorsOptions = {
     origin: string | undefined,
     callback: (err: Error | null, allow?: boolean) => void,
   ) {
-    // Permite requisições que não vem do navegador. Desativar em produção para segurança do backend
+    // Permite requisições que não vem do navegador. TODO: desativar em produção para segurança do backend
     if (!origin) return callback(null, true);
 
     if (allowedOrigins.includes(origin)) {

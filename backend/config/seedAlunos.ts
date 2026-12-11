@@ -1,5 +1,5 @@
 // Insere dados de matrículas fictícias para testes e desenvolvimento
-// Em produção, a matrícula real deve ser cadastrada pelo gestor do sistema (super-admin)
+// TODO: em produção, a matrícula real deve ser cadastrada pelo gestor do sistema (super-admin)
 
 import AlunoMatricula from "../models/AlunoMatricula.ts";
 
