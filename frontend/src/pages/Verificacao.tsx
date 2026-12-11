@@ -94,7 +94,6 @@ function Verificacao() {
   return (
     <div className="cerf-scan-bg min-h-screen flex items-center justify-center p-8">
       <div className="w-full max-w-xl cerf-surface">
-        {/* Header */}
         <div className="px-6 pt-6 pb-4">
           <h1 className="cerf-heading text-center text-2xl flex items-center justify-center gap-2">
             <Camera className="w-6 h-6 cerf-accent-text" />
@@ -102,9 +101,7 @@ function Verificacao() {
           </h1>
         </div>
 
-        {/* Conteúdo */}
         <div className="px-6 pb-6 space-y-6">
-          {/* Video Canvas Detector */}
           <VideoCanvasDetector
             videoRef={videoRef}
             canvasRef={canvasRef}
@@ -114,7 +111,6 @@ function Verificacao() {
             getDistanceMessage={getDistanceMessage}
           />
 
-          {/* Mensagens de Erro */}
           {(apiError || faceError) && (
             <div className="cerf-alert-error p-4 flex items-start gap-2">
               <XCircle className="w-5 h-5 flex-shrink-0 mt-0.5 cerf-alert-error-text" />
@@ -122,7 +118,6 @@ function Verificacao() {
             </div>
           )}
 
-          {/* Resultado da Verificação */}
           {verificacaoCompleta && resultadoVerificacao && (
             <div
               className={`p-6 ${

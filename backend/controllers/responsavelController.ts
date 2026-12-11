@@ -142,7 +142,7 @@ export class ResponsavelController {
     }
   }
 
-  async logout(req: Request, res: Response) {
+  async logout(_req: Request, res: Response) {
     try {
       removerTokens(res);
       res.json({ success: true, message: "Logout realizado com sucesso" });

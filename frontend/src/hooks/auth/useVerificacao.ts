@@ -1,5 +1,4 @@
 import { useEffect, useState, useCallback } from "react";
-
 import { useApi } from "../api/useApi";
 import { useFaceDetection } from "../detection/useFaceDetection";
 import { useValidation } from "../validation/useValidation";

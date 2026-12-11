@@ -9,7 +9,6 @@ interface MatchResult {
 export class FaceRecognitionService {
   private threshold = threshold;
 
-  // Compara os vetores (arrays) dos rostos usando similaridade de cossenos
   calcularSimilaridadeCossenos(descriptor1: number[], descriptor2: number[]): number {
     if (descriptor1.length !== descriptor2.length) {
       return 0;
@@ -29,7 +28,6 @@ export class FaceRecognitionService {
 
     const magnitude = Math.sqrt(norma1) * Math.sqrt(norma2);
 
-    // Evita divisão por zero
     if (magnitude === 0) {
       return 0;
     }
@@ -44,9 +42,11 @@ export class FaceRecognitionService {
   ): Promise<MatchResult | null> {
     const usuarios = await Usuario.find({});
 
-    let melhorMatch: MatchResult | null = null;
     // Procuramos a maior similaridade possível nos rostos cadastrados no banco de dados
-    let maiorSimilaridade = -Infinity; // Começa com o valor mais baixo possível
+    let melhorMatch: MatchResult | null = null;
+
+    // Começa pelo menor valor
+    let maiorSimilaridade = -Infinity;
 
     for (const usuario of usuarios) {
       const similaridade = this.calcularSimilaridadeCossenos(descriptorBusca, usuario.descriptor);

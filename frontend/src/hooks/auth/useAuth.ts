@@ -210,13 +210,11 @@ export const useAuth = () => {
     isAuthenticated,
     admin,
     loading,
-
     login,
     logout,
     verifyToken,
     authenticatedFetch,
     refreshAccessToken,
-
     isAdmin,
     isSeguranca,
     isDesenvolvedor,

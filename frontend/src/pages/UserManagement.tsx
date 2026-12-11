@@ -98,7 +98,6 @@ function UserManagement() {
             </div>
           </div>
 
-          {/* Barra de Pesquisa */}
           <div className="p-6 cerf-surface border-b" style={{ borderColor: "var(--cerf-border)" }}>
             <div className="relative max-w-md">
               <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 h-5 w-5 text-gray-400" />
@@ -113,7 +112,6 @@ function UserManagement() {
           </div>
 
           <div className="p-6 cerf-surface">
-            {/* Mensagem de Erro */}
             {error && (
               <div className="cerf-alert-error mb-6 p-4 flex items-center gap-3">
                 <AlertTriangle className="h-5 w-5 flex-shrink-0 cerf-alert-error-text" />
@@ -130,7 +128,6 @@ function UserManagement() {
               </div>
             )}
 
-            {/* Lista de Usuários */}
             {usuarios.length === 0 && !loading ? (
               <div className="text-center py-12">
                 <Users className="h-16 w-16 text-gray-300 mx-auto mb-4" />
@@ -180,7 +177,6 @@ function UserManagement() {
               </div>
             )}
 
-            {/* Indicador de Carregamento */}
             {loading && (
               <div className="flex justify-center items-center py-8">
                 <Loader className="h-6 w-6 animate-spin cerf-accent-text mr-2" />
@@ -188,7 +184,6 @@ function UserManagement() {
               </div>
             )}
 
-            {/* Indicador de Fim da Lista */}
             {!hasMore && usuarios.length > 0 && (
               <div className="text-center py-6">
                 <p className="cerf-subtext text-sm">
@@ -202,7 +197,6 @@ function UserManagement() {
         </div>
       </div>
 
-      {/* Modal de Confirmação de Remoção */}
       {usuarioParaRemover && (
         <div className="cerf-modal-overlay fixed inset-0 flex items-center justify-center p-4 z-50">
           <div className="cerf-surface max-w-md w-full p-6">

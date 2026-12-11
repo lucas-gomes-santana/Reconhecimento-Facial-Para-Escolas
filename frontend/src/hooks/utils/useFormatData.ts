@@ -1,5 +1,4 @@
 import { useCallback } from "react";
-
 import { formatData as formatDataUtil } from "../../utils/formatData";
 
 export const useFormatData = () => {

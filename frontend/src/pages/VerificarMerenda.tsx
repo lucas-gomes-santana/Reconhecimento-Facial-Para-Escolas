@@ -183,7 +183,6 @@ function VerificarMerenda() {
   return (
     <div className="cerf-scan-bg min-h-screen flex items-center justify-center p-8">
       <div className="w-full max-w-2xl cerf-surface">
-        {/* Header com ícones */}
         <div className="px-8 pt-8 pb-4">
           <h1 className="cerf-heading text-center text-3xl flex items-center justify-center gap-3">
             <div className="relative">
@@ -193,9 +192,7 @@ function VerificarMerenda() {
           </h1>
         </div>
 
-        {/* Conteúdo */}
         <div className="px-8 pb-8 space-y-6">
-          {/* Video Canvas Detector */}
           <VideoCanvasDetector
             videoRef={videoRef}
             canvasRef={canvasRef}
@@ -205,7 +202,6 @@ function VerificarMerenda() {
             getDistanceMessage={getDistanceMessage}
           />
 
-          {/* Mensagens de Erro */}
           {(apiError || faceError) && (
             <div className="cerf-alert-error p-4 flex items-start gap-2">
               <XCircle className="w-5 h-5 flex-shrink-0 mt-0.5 cerf-alert-error-text" />
@@ -213,10 +209,8 @@ function VerificarMerenda() {
             </div>
           )}
 
-          {/* Resultado da Verificação */}
           {renderResultado()}
 
-          {/* Botões de Ação */}
           {renderBotaoAcao()}
         </div>
       </div>

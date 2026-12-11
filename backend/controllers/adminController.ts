@@ -58,7 +58,6 @@ export class AdminController {
       return res.status(401).json({ message: "Senha incorreta" });
     }
 
-    // Gerar token JWT
     const payload: TokenPayload = {
       id: String(admin._id),
       nome: admin.nome,
